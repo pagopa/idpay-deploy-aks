@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/idpay-onboarding-workflow
-    tag: v1.14.0@sha256:6720894b1820e4099c1521a2720bfef7a8f78192e29a024c48eed1b1b82cb09d
+    tag: v1.15.0@sha256:b485a80e180a64043ec97c3d0526c4795b1f731976cb5e4f4adb4d2affe7ccf5
     pullPolicy: Always
 
   ingress:
