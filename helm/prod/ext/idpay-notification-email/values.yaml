@@ -2,7 +2,7 @@ microservice-chart:
 
   image:
     repository: ghcr.io/pagopa/idpay-notification-email
-    tag: v1.11.1@sha256:42e8b412022f3f497b5aacd5f2e2fd5a23db1f373cd97dca4a86e024e4cef45b
+    tag: v1.11.2@sha256:0b1c4ab1c1fbfbb8a2851fd3ddef0e0357f0e8e80bf62375d67a39c5b471dab3
     pullPolicy: Always
 
   ingress:
