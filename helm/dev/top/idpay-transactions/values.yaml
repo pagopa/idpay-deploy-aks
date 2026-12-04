@@ -1,6 +1,6 @@
 microservice-chart:
   image:
-    repository: ghcr.io/pagopa/idpay-transactions
+    repository: ghcr.io/pagopa/idpay-BND-2765
     tag: snapshot-develop
     pullPolicy: Always
 
