@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/idpay-transactions
-    tag: snapshot-develop
+    tag: snapshot-develop@sha256:29b7ec7a4cad48baca4811f37a2af86486e958ece941b592f9d1639e3a7107e2
     pullPolicy: Always
 
   ingress:

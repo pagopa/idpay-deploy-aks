@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/idpay-reward-calculator
-    tag: snapshot-develop
+    tag: snapshot-develop@sha256:4ba70b64e6c840f4810c26ca79c1f711bb1da2a794e848521ddae0d825aa57da
     pullPolicy: Always
 
   ingress:
