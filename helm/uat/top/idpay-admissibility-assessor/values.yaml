@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/idpay-admissibility-assessor
-    tag: snapshot-uat
+    tag: snapshot-BV-59-test-c001
     pullPolicy: Always
 
   ingress:
@@ -74,8 +74,8 @@ microservice-chart:
 
     ANPR_ENV: uat
     ANPR_AUTH_USERID: pagopa-idpay
-    #ANPR_BASE_URL: https://modipa-val.anpr.interno.it/govway/rest/in/MinInternoPortaANPR-PDND
-    ANPR_BASE_URL: http://idpay-mock-microservice-chart:8080/idpay/mock/anpr
+    ANPR_BASE_URL: https://modipa-val.anpr.interno.it/govway/rest/in/MinInternoPortaANPR-PDND
+    #ANPR_BASE_URL: http://idpay-mock-microservice-chart:8080/idpay/mock/anpr
     ANPR_KO_ANOMALY_CODES_LIST: EN122,TEST001
 
     #TODO Now we are using MOCK on APIM for ISEE
