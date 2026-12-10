@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/idpay-transactions
-    tag: snapshot-develop
+    tag: snapshot-BND-2887-inhibition-action-on-revoked-status
     pullPolicy: Always
 
   ingress:
