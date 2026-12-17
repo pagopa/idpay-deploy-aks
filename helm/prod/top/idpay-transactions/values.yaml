@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/idpay-transactions
-    tag: v1.23.0@sha256:677ccbb50b48346420432dc6d259bdd241051cd098cf835756de7b3689aff0fb
+    tag: v1.24.0@sha256:014a5ab3356b48d38611269ed83bc89d589e81879bca35b50b2fd076fb31a5c0
     pullPolicy: Always
 
   ingress:
