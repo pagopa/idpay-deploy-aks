@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/idpay-asset-register-backend
-    tag: v1.7.0@sha256:60ab3db5682e76bf8bd6fffcc9e8c347b5625c5caf4b27e1fa2b2e42bf886831
+    tag: v1.8.0@sha256:90c0b178853a5479c8aefc6e5bfeccf7ab73d658f57dfe1057d8612eb8a39f23
     pullPolicy: Always
 
   ingress:
