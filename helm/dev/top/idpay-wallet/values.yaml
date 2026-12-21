@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/idpay-wallet
-    tag: snapshot-develop
+    tag: snapshot-and-mora-barcode-review-wallet-grants
     pullPolicy: Always
 
   ingress:
