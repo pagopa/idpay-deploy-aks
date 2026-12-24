@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/idpay-asset-register-backend
-    tag: snapshot-uat
+    tag: snapshot-uat@sha256:0fa2506d5a559b58f4cd70755b7976dd4209389b93411d89e1171d9913ccfc58
     pullPolicy: Always
 
   ingress:
