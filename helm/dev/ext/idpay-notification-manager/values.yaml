@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/idpay-notification-manager
-    tag: snapshot-develop
+    tag: snapshot-develop@sha256:00fc15c2f4ba028746e10c3e57918ba69fb90cee01fbf6c654cf04366edcd3f7
     pullPolicy: Always
 
   ingress:

@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/idpay-admissibility-assessor
-    tag: snapshot-develop
+    tag: snapshot-develop@sha256:4d69ad78636d68b3c9f130ec87e9a675675a9f91b92833622e331efb7f0c9728
     pullPolicy: Always
 
   ingress:
