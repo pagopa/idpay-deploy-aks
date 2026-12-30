@@ -2,7 +2,7 @@ microservice-chart:
 
   image:
     repository: ghcr.io/pagopa/idpay-notification-email
-    tag: snapshot-uat
+    tag: snapshot-uat@sha256:3999bd43f52426bf281f4e294470bb86180a6944b88b050061273bfdba561bf5
     pullPolicy: Always
 
   ingress:

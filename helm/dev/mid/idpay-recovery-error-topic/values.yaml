@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/idpay-recovery-error-topic
-    tag: snapshot-develop
+    tag: snapshot-develop@sha256:e73c37122080e146cddb7d9439f881bcb01107d1ea8ebfdba4c690ff099a5521
     pullPolicy: Always
 
   resources:

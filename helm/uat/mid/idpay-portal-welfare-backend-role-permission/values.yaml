@@ -5,7 +5,7 @@ microservice-chart:
 
   image:
     repository: ghcr.io/pagopa/idpay-portal-welfare-backend-role-permission
-    tag: snapshot-uat
+    tag: snapshot-uat@sha256:35496054bd6d0ed6c273be5d0bb7da242307b165a262851c5d00f7d7fc15dcb6
     pullPolicy: Always
 
   ingress:

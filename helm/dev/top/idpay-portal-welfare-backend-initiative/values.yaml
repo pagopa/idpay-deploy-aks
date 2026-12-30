@@ -2,7 +2,7 @@ microservice-chart:
 
   image:
     repository: ghcr.io/pagopa/idpay-portal-welfare-backend-initiative
-    tag: snapshot-develop
+    tag: snapshot-develop@sha256:4ed9f0fd4245f4ae256d2f70b1b782a2ec1ee7b8443f44c3b4e2d89d606e0322
     pullPolicy: Always
 
   ingress:
